@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Cuidar da Mente</title>
+  <meta name="description" content="Informações, recursos e apoio sobre saúde mental. Dicas, frases motivacionais e contatos de apoio.">
+  <style>
+    /* Reset simples */
+    *,*::before,*::after{box-sizing:border-box}
+    html,body{height:100%}
+    body{margin:0;font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;line-height:1.5;color:#233; background: linear-gradient(180deg,#fbfdff,#f4fbff);}
+
+    /* Layout */
+    .container{max-width:1100px;margin:0 auto;padding:1rem}
+    header{background:#ffffffcc;backdrop-filter:blur(6px);border-radius:12px;padding:1rem;margin-top:1rem;box-shadow:0 6px 18px rgba(34,51,68,0.06)}
+    .brand{display:flex;align-items:center;gap:.75rem}
+    .logo{width:56px;height:56px;border-radius:12px;background:linear-gradient(135deg,#7fb7ff,#a8e6cf);display:flex;align-items:center;justify-content:center;font-weight:700;color:#fff}
+    nav{margin-left:auto}
+    .nav-list{display:flex;gap:.5rem;flex-wrap:wrap;list-style:none;padding:0;margin:0}
+    .nav-list a{display:inline-block;padding:.45rem .65rem;border-radius:8px;text-decoration:none;color:#0b3b66;font-weight:600}
+    .cta-help{background:#0b67a3;color:#fff}
+
+    main{display:grid;grid-template-columns:1fr 360px;gap:1rem;margin-top:1rem}
+    @media (max-width:900px){main{grid-template-columns:1fr} .aside{order:2}}
+
+    /* Hero */
+    .hero{background:linear-gradient(180deg,#fff,#f7fbff);padding:1.25rem;border-radius:10px}
+    .hero h1{margin:.25rem 0;font-size:clamp(1.6rem,2.5vw,2.2rem)}
+    .hero p{margin:.5rem 0 1rem;color:#345}
+    .hero .buttons{display:flex;gap:.5rem;flex-wrap:wrap}
+    .btn{padding:.6rem .85rem;border-radius:10px;text-decoration:none;font-weight:700;border:none;cursor:pointer}
+    .btn-primary{background:#0b67a3;color:#fff}
+    .btn-outline{background:transparent;border:2px solid #0b67a3;color:#0b67a3}
+
+    /* Cards */
+    .card{background:#fff;padding:1rem;border-radius:10px;box-shadow:0 4px 12px rgba(34,51,68,0.04)}
+    .resources .item{display:flex;gap:.75rem;align-items:flex-start;padding:.6rem 0;border-bottom:1px dashed #eef}
+    .resources .item:last-child{border-bottom:0}
+    .resource-badge{min-width:56px;height:56px;border-radius:8px;background:#e8f5ff;display:flex;align-items:center;justify-content:center;font-weight:700;color:#0b67a3}
+
+    /* Frases rotativas */
+    .phrases{font-size:1.05rem;font-weight:600;color:#063;min-height:48px;display:flex;align-items:center}
+
+    /* Article list */
+    .articles{display:grid;gap:.75rem}
+    .article{padding:.8rem;border-radius:8px;background:linear-gradient(180deg,#fff,#fcfeff)}
+    .article h3{margin:.25rem 0}
+    .article p{margin:.35rem 0;color:#476}
+
+    /* Footer */
+    footer{margin-top:1rem;padding:1rem;border-radius:10px;background:#fff;text-align:center;color:#345}
+
+    /* Accessibility helpers */
+    .skip-link{position:absolute;left:-999px;top:auto;width:1px;height:1px;overflow:hidden}
+    .skip-link:focus{left:12px;top:12px;width:auto;height:auto;padding:.4rem .6rem;background:#0b67a3;color:#fff;border-radius:6px}
+
+    /* Small print */
+    .disclaimer{font-size:.88rem;color:rgb(33, 10, 128);line-height:1.4}
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Pular para o conteúdo</a>
+  <div class="container">
+
+    <header role="banner" class="card" aria-label="Cabeçalho do site">
+      <div style="display:flex;align-items:center;gap:1rem">
+        <div class="brand">
+          <div class="logo" aria-hidden="true">CM</div>
+          <div>
+            <div style="font-weight:800">Cuidar da Mente</div>
+            <div style="font-size:.9rem;color:#557">Informação e apoio em saúde mental</div>
+          </div>
+        </div>
+        <nav aria-label="Navegação principal" style="margin-left:auto">
+          <ul class="nav-list">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#recursos">Recursos</a></li>
+            <li><a href="#artigos">Artigos</a></li>
+            <li><a href="#frases">Frases</a></li>
+            <li><a class="cta-help" href="#contato">Preciso de ajuda</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section aria-labelledby="home" class="hero">
+        <h1 id="home">Cuidar da mente é cuidar da vida</h1>
+        <p>Informação esclarecedora, apoio e práticas comuns para seu bem-estar emocional. Se precisa de ajuda agora, veja nossa seção de recursos.</p>
+        <div class="buttons">
+          <a class="btn btn-primary" href="#recursos">Contatos de apoio</a>
+          <a class="btn btn-outline" href="#artigos">Artigos</a>
+        </div>
+
+        <div style="display:flex;gap:1rem;margin-top:1rem;flex-wrap:wrap">
+          <div class="card" style="flex:1;min-width:220px">
+            <strong>Precisa de ajuda?</strong>
+            <p class="disclaimer">Se você ou alguém está em risco imediato, procure atendimento de emergência local ou ligue para a linha de apoio de crise. Este site é informativo e não substitui atendimento profissional.</p>
+            <p style="margin:.5rem 0"><a href="#recursos" class="btn btn-primary">Ver recursos 24h</a></p>
+          </div>
+
+          <div class="card" style="min-width:220px">
+            <strong>Frase do dia</strong>
+            <div id="phrase" class="phrases" aria-live="polite">Um passo de cada vez já é caminho.</div>
+            <button class="btn btn-outline" style="margin-top:.5rem" onclick="nextPhrase()">Nova frase</button>
+          </div>
+        </div>
+
+        <div style="margin-top:1rem" class="card">
+          <strong>Busca por temas</strong>
+          <form role="search" id="searchForm" style="display:flex;gap:.5rem;margin-top:.6rem">
+            <label for="q" class="sr-only" style="position:absolute;left:-9999px">Pesquisar</label>
+            <input id="q" name="q" placeholder="ansiedade, depressão, autocuidado..." style="flex:1;padding:.6rem;border-radius:8px;border:1px solid #dfe8f2">
+            <button class="btn btn-primary" type="submit">Pesquisar</button>
+          </form>
+        </div>
+
+        <h2 style="margin-top:1rem">Últimos artigos</h2>
+        <div id="artigos" class="articles">
+          <article class="article" aria-labelledby="a1">
+            <h3 id="a1">O que é ansiedade e como lidar</h3>
+            <p>Vamos explicar sinais comuns de ansiedade e técnicas simples de respiração e autocuidado para o dia a dia.</p>
+          </article>
+
+          <article class="article" aria-labelledby="a2">
+            <h3 id="a2">Sinais de depressão: quando buscar ajuda</h3>
+            <p>Como identificar mudanças duradouras no humor e quando é importante procurar um profissional.</p>
+          </article>
+
+          <article class="article" aria-labelledby="a3">
+            <h3 id="a3">Autocuidado prático: 7 passos para começar</h3>
+            <p>Uma rotina simples de 7 dias para cuidar do sono, alimentação e pequenas atividades que ajudam o bem-estar.</p>
+          </article>
+        </div>
+
+      </section>
+
+      <aside class="aside" aria-labelledby="recursos">
+        <div class="card resources" id="recursos">
+          <h2 id="recursos-title">Recursos e contatos</h2>
+
+          <div class="item">
+            <div class="resource-badge">24h</div>
+            <div>
+              <div style="font-weight:700">Linha de apoio — Crise mental (Exemplo)</div>
+              <div style="font-size:.95rem;color:rgb(147, 147, 156)">Telefone: (00) 0000-0000 — Atendimento 24h</div>
+              <p style="margin:.3rem 0"><a href="#" class="btn btn-outline">Ligar</a></p>
+            </div>
+          </div>
+
+          <div class="item">
+            <div class="resource-badge">ONG</div>
+            <div>
+              <div style="font-weight:700">Centro de Apoio Local</div>
+              <div style="font-size:.95rem;color:#556">Atendimento psicológico com encaminhamento — Segunda a Sexta</div>
+              <p style="margin:.3rem 0"><a href="#" class="btn btn-outline">Ver detalhes</a></p>
+            </div>
+          </div>
+
+          <div class="item">
+            <div class="resource-badge">WEB</div>
+            <div>
+              <div style="font-weight:700">Recursos nacionais</div>
+              <div style="font-size:.95rem;color:#556">Links para sites oficiais e guias de apoio.</div>
+              <p style="margin:.3rem 0"><a href="#" class="btn btn-outline">Abrir</a></p>
+            </div>
+          </div>
+
+          <p style="margin-top:.75rem" class="disclaimer">Observação: substitua os contatos de exemplo por números e serviços verificados da sua comunidade antes de publicar.</p>
+        </div>
+
+        <div class="card" style="margin-top:1rem">
+          <h3>Downloads</h3>
+          <p>Guia: Roteiro de autocuidado (7 dias)</p>
+          <p><a class="btn btn-primary" href="#">Baixar PDF</a></p>
+        </div>
+
+        <div class="card" style="margin-top:1rem">
+          <h3 id="contato">Contato</h3>
+          <form id="contactForm" novalidate>
+            <label for="name">Nome (opcional)</label>
+            <input id="name" name="name" placeholder="Seu nome" style="width:100%;padding:.6rem;margin:.3rem 0;border-radius:8px;border:1px solid #e3eef6">
+
+            <label for="message">Mensagem</label>
+            <textarea id="message" name="message" rows="4" placeholder="Como podemos ajudar?" style="width:100%;padding:.6rem;margin:.3rem 0;border-radius:8px;border:1px solid #e3eef6"></textarea>
+
+            <div style="font-size:.85rem;color:#556;margin-bottom:.5rem">Este formulário não é monitorado 24/7. Em casos de emergência, procure serviço de urgência local.</div>
+            <button class="btn btn-primary" type="submit">Enviar</button>
+          </form>
+        </div>
+
+      </aside>
+
+    </main>
+
+    <footer class="card">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.5rem">
+        <div>
+          <strong>Cuidar da Mente</strong><div style="font-size:.9rem;color:#556">Projeto informativo — não substitui avaliação clínica</div>
+        </div>
+        <div style="font-size:.9rem;color:#556">&copy; <span id="year"></span> • Privacidade e Termos</div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    // Frases motivacionais
+    const phrases = [
+      'Viva um dia de cada vez.',
+      'Sentir não é fraqueza, é ser humano.',
+      'Pedir ajuda também é um ato de coragem.',
+      'Você não está sozinho, falar é o primeiro passo.',
+      'Se permita começar novamente hoje.',
+      'Tenha orgulho de quem se tornou e do que construiu. Você faz a diferença.'
+    ];
+    let index = 0;
+    const phraseEl = document.getElementById('phrase');
+    function nextPhrase(){
+      index = (index + 1) % phrases.length;
+      phraseEl.textContent = phrases[index];
+    }
+    setInterval(nextPhrase,5000);
+
+    // Ano dinâmico
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Busca simulada
+    document.getElementById('searchForm').addEventListener('submit', function(e){
+      e.preventDefault();
+      const q = document.getElementById('q').value.trim();
+      if(q){
+        alert('Você pesquisou por: ' + q + ' ');
+      } else {
+        alert('Digite um termo para pesquisar:');
+      }
+    });
+
+    // Contato simulada
+    document.getElementById('contactForm').addEventListener('submit', function(e){
+      e.preventDefault();
+      const msg = document.getElementById('message').value.trim();
+      if(!msg){
+        alert('Escreva sua mensagem.');
+        return;
+      }
+      alert('Sua mensagem foi enviada!');
+      e.target.reset();
+    });
+  </script>
+</body>
+</html>
